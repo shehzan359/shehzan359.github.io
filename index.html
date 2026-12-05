@@ -3,57 +3,83 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f5f0">
+  <meta name="theme-color" content="#122a20">
   <meta name="description" content="Shehzan Shareef is an IT Engineer focused on enterprise support, endpoint management, identity, and service operations.">
   <title>Shehzan Shareef | IT Engineer</title>
   <style>
-    :root { color-scheme: light; --paper:#f5f5f0; --ink:#202522; --muted:#66716a; --line:#d9ded7; --accent:#315c4c; --soft:#e8eee8; --white:#fff; }
+    :root { color-scheme:light; --paper:#f4f5f0; --ink:#192520; --muted:#68756d; --line:#e1e6df; --green:#234c3d; --green-dark:#10281f; --mint:#bce8cd; --card:#fff; --shadow:0 16px 42px rgba(24,45,35,.055); }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
     body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px; }
-    a:hover { color:#193d30; }
-    .shell { width:min(100% - 40px, 920px); margin:0 auto; }
-    .topbar { display:flex; justify-content:space-between; align-items:center; padding:22px 0; border-bottom:1px solid var(--line); }
-    .brand { font-size:.92rem; font-weight:720; letter-spacing:-.02em; color:var(--ink); text-decoration:none; }
-    nav { display:flex; gap:21px; font-size:.85rem; }
-    nav a { color:var(--muted); text-decoration:none; }
-    nav a:hover { color:var(--ink); }
-    main { padding:64px 0 80px; }
-    .intro { padding:0 0 38px; border-bottom:1px solid var(--line); }
-    .eyebrow { color:var(--accent); font-size:.77rem; font-weight:750; letter-spacing:.13em; text-transform:uppercase; }
-    h1 { margin:10px 0 4px; font-size:clamp(2.6rem, 8vw, 4.4rem); line-height:1.05; letter-spacing:-.065em; }
-    .role { color:var(--muted); font-size:1.18rem; }
-    .intro-copy { max-width:700px; margin:24px 0 22px; font-size:1.05rem; }
-    .contact { display:flex; flex-wrap:wrap; gap:10px 20px; align-items:center; font-size:.91rem; }
-    .contact span { color:var(--muted); }
-    .contact a { font-weight:650; }
-    .section { padding:34px 0 32px; border-bottom:1px solid var(--line); scroll-margin-top:22px; }
-    .section-head { display:flex; align-items:baseline; gap:14px; margin-bottom:18px; }
-    h2 { margin:0; font-size:1.08rem; letter-spacing:-.015em; }
-    .section-index { color:var(--accent); font:700 .74rem/1 ui-monospace, SFMono-Regular, Menlo, monospace; }
-    .section p { margin:0; color:#3f4842; }
-    .skills { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-    .skill { padding:15px 16px; border:1px solid var(--line); border-radius:10px; background:rgba(255,255,255,.48); }
-    .skill h3 { margin:0 0 5px; font-size:.89rem; }
-    .skill p { color:var(--muted); font-size:.88rem; line-height:1.55; }
-    .job { padding:18px 0 18px 19px; border-left:2px solid #c7d5ca; }
-    .job + .job { margin-top:6px; }
+    body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.25; background-image:radial-gradient(#9eac9f .65px,transparent .65px); background-size:18px 18px; mask-image:linear-gradient(to bottom,black,transparent 70%); }
+    a { color:inherit; text-decoration-thickness:1px; text-underline-offset:3px; }
+    a:hover { color:var(--green); }
+    .shell { width:min(100% - 40px, 1040px); margin:0 auto; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; padding:16px 0; border-bottom:1px solid rgba(25,37,32,.1); position:sticky; top:0; z-index:10; background:rgba(244,245,240,.88); backdrop-filter:blur(16px); }
+    .brand { display:grid; place-items:center; width:40px; height:40px; border-radius:13px; background:var(--green-dark); color:var(--mint); font-size:.84rem; font-weight:800; letter-spacing:-.05em; text-decoration:none; box-shadow:0 5px 14px rgba(16,40,31,.18); }
+    nav { display:flex; gap:6px; font-size:.84rem; }
+    nav a { padding:8px 13px; border-radius:99px; color:var(--muted); text-decoration:none; transition:background .2s,color .2s; }
+    nav a:hover { color:var(--ink); background:#e7ece5; }
+    main { padding:38px 0 70px; }
+    .intro { position:relative; display:grid; grid-template-columns:minmax(0,1.4fr) minmax(260px,.72fr); align-items:center; gap:44px; min-height:440px; padding:50px 54px; overflow:hidden; border-radius:28px; color:#f6faf5; background:radial-gradient(ellipse at 10% 0%,rgba(84,135,102,.34),transparent 43%),linear-gradient(135deg,#122a20 0%,#173b2d 65%,#214c39 100%); box-shadow:0 24px 60px rgba(17,44,32,.16); }
+    .intro::before { content:""; position:absolute; width:430px; height:430px; border:1px solid rgba(188,232,205,.12); border-radius:50%; right:-150px; top:-190px; box-shadow:0 0 0 42px rgba(188,232,205,.025),0 0 0 86px rgba(188,232,205,.018); pointer-events:none; }
+    .intro-copy-wrap,.hero-panel { position:relative; z-index:1; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; color:var(--mint); font-size:.72rem; font-weight:780; letter-spacing:.13em; text-transform:uppercase; }
+    .eyebrow-dot { width:7px; height:7px; border-radius:50%; background:#8de1aa; box-shadow:0 0 0 4px rgba(141,225,170,.13); }
+    .eyebrow-divider { color:rgba(255,255,255,.35); }
+    h1 { margin:18px 0 7px; font-size:clamp(3.7rem,8vw,6.3rem); line-height:.91; letter-spacing:-.085em; font-weight:760; }
+    h1 span { color:var(--mint); }
+    .role { color:rgba(246,250,245,.78); font-size:1.11rem; letter-spacing:-.02em; }
+    .hero-copy { max-width:610px; margin:19px 0 22px; color:rgba(246,250,245,.72); font-size:.94rem; line-height:1.75; }
+    .contact { display:flex; flex-wrap:wrap; gap:9px; align-items:center; font-size:.79rem; }
+    .contact .location { display:inline-flex; gap:5px; align-items:center; margin-right:3px; padding:8px 2px; color:rgba(246,250,245,.62); }
+    .contact a { display:inline-flex; align-items:center; gap:7px; padding:8px 12px; border:1px solid rgba(255,255,255,.19); border-radius:99px; color:#f6faf5; font-weight:640; text-decoration:none; background:rgba(255,255,255,.055); transition:transform .2s,background .2s,border-color .2s; }
+    .contact a:hover { color:#fff; border-color:rgba(188,232,205,.62); background:rgba(255,255,255,.12); transform:translateY(-2px); }
+    .hero-panel { padding:22px; border:1px solid rgba(255,255,255,.15); border-radius:20px; background:linear-gradient(155deg,rgba(255,255,255,.12),rgba(255,255,255,.045)); box-shadow:inset 0 1px rgba(255,255,255,.12); backdrop-filter:blur(10px); }
+    .panel-top { display:flex; align-items:center; gap:9px; }
+    .panel-icon { display:grid; place-items:center; width:30px; height:30px; border-radius:10px; color:var(--mint); background:rgba(188,232,205,.12); font-size:1rem; }
+    .panel-label { color:rgba(246,250,245,.76); font-size:.76rem; font-weight:700; letter-spacing:.02em; }
+    .panel-live { display:inline-flex; align-items:center; gap:6px; margin-left:auto; color:#c8f0d3; font-size:.68rem; }
+    .panel-live i { width:6px; height:6px; border-radius:50%; background:#8de1aa; box-shadow:0 0 8px #8de1aa; }
+    .panel-title { max-width:230px; margin:19px 0; color:#fff; font-size:1.12rem; font-weight:680; line-height:1.35; letter-spacing:-.03em; }
+    .panel-rule { height:1px; background:rgba(255,255,255,.14); }
+    .metric { display:flex; align-items:center; gap:14px; padding:16px 0; border-bottom:1px solid rgba(255,255,255,.11); }
+    .metric strong { min-width:70px; color:var(--mint); font-size:2.2rem; line-height:1; letter-spacing:-.08em; }
+    .metric strong span { font-size:1.25rem; }
+    .metric b,.metric small { display:block; }
+    .metric b { color:#f5faf5; font-size:.78rem; }
+    .metric small { margin-top:2px; color:rgba(246,250,245,.55); font-size:.67rem; }
+    .panel-foot { display:flex; align-items:center; gap:8px; padding-top:15px; color:rgba(246,250,245,.65); font-size:.7rem; }
+    .panel-spark { color:var(--mint); }
+    .section { padding:28px 0 8px; scroll-margin-top:82px; }
+    .section-head { display:flex; align-items:center; gap:12px; margin:0 0 17px; }
+    h2 { margin:0; font-size:1.15rem; letter-spacing:-.035em; }
+    .section-index { display:grid; place-items:center; width:29px; height:29px; border-radius:10px; color:var(--green); background:#dfece1; font:750 .69rem/1 ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .section > p { max-width:840px; margin:0; padding:22px 24px; border:1px solid var(--line); border-radius:16px; color:#4b5850; background:rgba(255,255,255,.7); box-shadow:var(--shadow); }
+    .skills { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+    .skill { min-height:130px; padding:18px; border:1px solid var(--line); border-radius:15px; background:rgba(255,255,255,.82); box-shadow:var(--shadow); transition:transform .22s,border-color .22s,box-shadow .22s; }
+    .skill:hover { transform:translateY(-3px); border-color:#c6d9c9; box-shadow:0 18px 38px rgba(24,45,35,.09); }
+    .skill h3 { margin:0 0 8px; font-size:.86rem; letter-spacing:-.02em; }
+    .skill p { margin:0; color:var(--muted); font-size:.78rem; line-height:1.6; }
+    .job { padding:20px 22px 20px 24px; border:1px solid var(--line); border-left:3px solid #80b895; border-radius:14px; background:rgba(255,255,255,.84); box-shadow:var(--shadow); }
+    .job + .job { margin-top:11px; }
     .job-top { display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
-    h3 { margin:0; font-size:1rem; }
-    .date { flex:none; color:var(--muted); font-size:.84rem; }
-    .job-meta { margin:3px 0 9px !important; color:var(--accent) !important; font-size:.9rem; font-weight:650; }
-    ul { margin:8px 0 0; padding-left:19px; color:#3f4842; }
+    h3 { margin:0; font-size:.94rem; letter-spacing:-.02em; }
+    .date { flex:none; color:var(--muted); font-size:.76rem; }
+    .job-meta { margin:4px 0 9px !important; color:var(--green) !important; font-size:.75rem; font-weight:680; }
+    ul { margin:8px 0 0; padding-left:18px; color:#4b5850; font-size:.84rem; }
     li { padding-left:4px; margin:5px 0; }
-    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:15px; }
-    .chip { padding:5px 10px; border-radius:99px; background:var(--soft); color:#345445; font-size:.78rem; font-weight:650; }
-    .edu { display:flex; justify-content:space-between; gap:16px; padding:13px 0; }
-    .edu + .edu { border-top:1px solid var(--line); }
-    .edu p { font-size:.9rem; }
-    .edu-date { flex:none; color:var(--muted); font-size:.85rem; }
-    footer { display:flex; justify-content:space-between; gap:20px; padding:22px 0 30px; color:var(--muted); font-size:.82rem; }
-    @media (max-width:650px) { .shell { width:min(100% - 30px, 920px); } .topbar { align-items:flex-start; gap:18px; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; font-size:.79rem; } main { padding-top:44px; } .skills { grid-template-columns:1fr; } .job-top,.edu { display:block; } .date,.edu-date { display:block; margin-top:3px; } footer { display:block; } }
-    @media print { body { background:#fff; } .topbar { display:none; } main { padding-top:20px; } .shell { width:100%; } .section,.intro { break-inside:avoid; } }
+    .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .chip { padding:7px 11px; border:1px solid #e0e8df; border-radius:99px; color:#345445; background:#edf4ed; font-size:.72rem; font-weight:650; }
+    .edu { display:flex; justify-content:space-between; gap:16px; padding:17px 19px; border:1px solid var(--line); border-radius:13px; background:rgba(255,255,255,.8); }
+    .edu + .edu { margin-top:9px; }
+    .edu p { margin:4px 0 0; color:var(--muted); font-size:.82rem; }
+    .edu-date { flex:none; color:var(--muted); font-size:.76rem; }
+    footer { display:flex; justify-content:space-between; gap:20px; margin-top:44px; padding:20px 0 28px; border-top:1px solid rgba(25,37,32,.12); color:var(--muted); font-size:.77rem; }
+    @media (max-width:850px) { .intro { grid-template-columns:1fr minmax(230px,.72fr); gap:26px; padding:40px 36px; } .skills { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:650px) { .shell { width:min(100% - 28px,1040px); } .topbar { padding:12px 0; } nav { gap:1px; font-size:.73rem; } nav a { padding:7px 8px; } main { padding:22px 0 50px; } .intro { grid-template-columns:1fr; gap:24px; min-height:0; padding:34px 24px 24px; border-radius:22px; } h1 { font-size:clamp(3.5rem,16vw,5rem); } .hero-copy { font-size:.88rem; } .hero-panel { padding:18px; } .panel-title { max-width:none; } .section { padding-top:24px; } .skills { grid-template-columns:1fr; gap:9px; } .skill { min-height:0; padding:15px 16px; } .job { padding:17px; } .job-top,.edu { display:block; } .date,.edu-date { display:block; margin-top:4px; } footer { display:block; } footer span { display:block; } footer span + span { margin-top:4px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:.01ms !important; } }
+    @media print { body { background:#fff; } .topbar { display:none; } main { padding-top:20px; } .shell { width:100%; } .intro { color:#fff; print-color-adjust:exact; } .section,.intro,.job,.skill,.edu { break-inside:avoid; } }
   </style>
 </head>
 <body>
@@ -66,11 +92,21 @@
     </header>
     <main id="top">
       <section class="intro" id="about" aria-labelledby="name">
-        <div class="eyebrow">IT Engineer · Enterprise Support</div>
-        <h1 id="name">Shehzan Shareef</h1>
-        <div class="role">Making everyday technology work better for people.</div>
-        <p class="intro-copy">Results-driven IT professional with 4+ years of experience supporting enterprise teams across end-user services, endpoint management, identity and access, and IT service operations. I enjoy solving the issue in front of me while improving the process that helps prevent it from happening again.</p>
-        <div class="contact"><span>Based in India</span><a href="mailto:shehzans.shareef@gmail.com">Email me</a><a href="tel:+917353496684">+91 7353496684</a><a href="https://www.linkedin.com/in/shehzan-shareef" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+        <div class="intro-copy-wrap">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> IT Engineer <span class="eyebrow-divider">/</span> Enterprise Support</div>
+          <h1 id="name">Shehzan<br><span>Shareef.</span></h1>
+          <div class="role">Making everyday technology work better for people.</div>
+          <p class="hero-copy">Results-driven IT professional with 4+ years of experience supporting enterprise teams across end-user services, endpoint management, identity and access, and IT service operations. I enjoy solving the issue in front of me while improving the process that helps prevent it from happening again.</p>
+          <div class="contact"><span class="location"><span aria-hidden="true">⌖</span> India</span><a href="mailto:shehzans.shareef@gmail.com">Email me <span aria-hidden="true">↗</span></a><a href="tel:+917353496684">+91 7353496684</a><a href="https://www.linkedin.com/in/shehzan-shareef" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <aside class="hero-panel" aria-label="Experience snapshot">
+          <div class="panel-top"><span class="panel-icon" aria-hidden="true">✳</span><span class="panel-label">At a glance</span><span class="panel-live"><i></i> Available</span></div>
+          <p class="panel-title">Keeping teams connected, productive, and supported.</p>
+          <div class="panel-rule"></div>
+          <div class="metric"><strong>4<span>+</span></strong><div><b>Years in IT</b><small>Enterprise support &amp; operations</small></div></div>
+          <div class="metric"><strong>97<span>%</span></strong><div><b>SLA achievement</b><small>Across 40+ weekly tickets</small></div></div>
+          <div class="panel-foot"><span class="panel-spark" aria-hidden="true">↗</span> People-first. Process-minded.</div>
+        </aside>
       </section>
       <section class="section" aria-labelledby="summary-title">
         <div class="section-head"><span class="section-index">01</span><h2 id="summary-title">A little about my work</h2></div>
