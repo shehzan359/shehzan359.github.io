@@ -54,6 +54,20 @@
     footer { display:flex; justify-content:space-between; gap:20px; padding:22px 0 30px; color:var(--muted); font-size:.82rem; }
     @media (max-width:650px) { .shell { width:min(100% - 30px, 920px); } .topbar { align-items:flex-start; gap:18px; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; font-size:.79rem; } main { padding-top:44px; } .skills { grid-template-columns:1fr; } .job-top,.edu { display:block; } .date,.edu-date { display:block; margin-top:3px; } footer { display:block; } }
     @media print { body { background:#fff; } .topbar { display:none; } main { padding-top:20px; } .shell { width:100%; } .section,.intro { break-inside:avoid; } }
+
+    .contact { gap:9px 13px; }
+    .contact a:last-child { color:var(--accent); }
+    .focus-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .focus-grid .skill { min-height:145px; }
+    .project-card { padding:22px; border:1px solid var(--line); border-radius:15px; background:rgba(255,255,255,.72); box-shadow:0 10px 28px rgba(32,48,38,.035); }
+    .project-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+    .project-kicker { display:block; margin-bottom:4px; color:var(--accent); font-size:.7rem; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
+    .project-card h3 { font-size:1.06rem; }
+    .project-card > p { max-width:760px; margin:12px 0 0; color:#4c5850; font-size:.91rem; }
+    .project-link { flex:none; padding:7px 12px; border:1px solid #cbd9ce; border-radius:99px; color:var(--accent); font-size:.78rem; font-weight:700; text-decoration:none; }
+    .project-link:hover { background:#eaf0ea; }
+    @media (max-width:850px) { .focus-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media (max-width:650px) { .focus-grid { grid-template-columns:1fr; } .focus-grid .skill { min-height:0; } .project-top { display:block; } .project-link { display:inline-flex; margin-top:12px; } }
   </style>
 </head>
 <body>
@@ -61,7 +75,7 @@
     <header class="topbar">
       <a class="brand" href="#top">SS<span aria-hidden="true">.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a>
+        <a href="#about">About</a><a href="#focus">Focus areas</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
       </nav>
     </header>
     <main id="top">
@@ -70,14 +84,28 @@
         <h1 id="name">Shehzan Shareef</h1>
         <div class="role">Making everyday technology work better for people.</div>
         <p class="intro-copy">Results-driven IT professional with 4+ years of experience supporting enterprise teams across end-user services, endpoint management, identity and access, and IT service operations. I enjoy solving the issue in front of me while improving the process that helps prevent it from happening again.</p>
-        <div class="contact"><span>Based in India</span><a href="mailto:shehzans.shareef@gmail.com">Email me</a><a href="tel:+917353496684">+91 7353496684</a><a href="https://www.linkedin.com/in/shehzan-shareef" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+        <div class="contact"><span>Based in India</span><a href="mailto:shehzans.shareef@gmail.com">Email me</a><a href="tel:+917353496684">+91 7353496684</a><a href="https://www.linkedin.com/in/shehzan-shareef" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/shehzan359" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       </section>
       <section class="section" aria-labelledby="summary-title">
         <div class="section-head"><span class="section-index">01</span><h2 id="summary-title">A little about my work</h2></div>
-        <p>My experience spans L1/L2 support, incident and request management, device deployment, Microsoft 365, Active Directory and Entra ID. I work across Windows, macOS, and mobile environments, and bring a steady focus on clear communication, reliable resolution, and practical automation.</p>
+        <p>My work sits at the intersection of people, devices, and the systems that keep a business moving. I support employees, manage endpoints and access, coordinate with vendors, and look for ways to make everyday IT services more reliable. I also explore practical uses of AI and automation to speed up research, documentation, and routine work.</p>
+      </section>
+      <section class="section" id="focus" aria-labelledby="focus-title">
+        <div class="section-head"><span class="section-index">02</span><h2 id="focus-title">What I work on</h2></div>
+        <div class="skills focus-grid">
+          <article class="skill"><h3>AI &amp; productivity</h3><p>Practical use of AI tools for research, first drafts of support documentation, summarizing recurring issues, and reducing repetitive work, with human review.</p></article>
+          <article class="skill"><h3>Asset management</h3><p>Device inventory, assignment, deployment, lifecycle tracking, returns, and accurate IT asset records.</p></article>
+          <article class="skill"><h3>Vendor management</h3><p>Vendor communication and follow-up for support requests, service issues, equipment delivery, repairs, and replacements.</p></article>
+          <article class="skill"><h3>Procurement coordination</h3><p>IT hardware and software requests, quote and order follow-up, approvals, delivery tracking, and coordination with internal teams.</p></article>
+          <article class="skill"><h3>Employee IT support</h3><p>L1/L2 service, onboarding and offboarding, troubleshooting, incident response, clear updates, and SLA-focused resolution.</p></article>
+          <article class="skill"><h3>Identity &amp; endpoint operations</h3><p>Microsoft 365, Active Directory, Entra ID, MFA, access provisioning, Intune, Jamf, device compliance, and deployment.</p></article>
+          <article class="skill"><h3>IT service management</h3><p>ServiceNow, Jira, BMC Remedy, ticket queues, escalations, incident and request workflows, and service documentation.</p></article>
+          <article class="skill"><h3>Automation &amp; process improvement</h3><p>PowerShell, Power Automate, Jira and Slack workflows, recurring task automation, knowledge bases, and runbooks.</p></article>
+          <article class="skill"><h3>Workplace &amp; connectivity</h3><p>Windows, macOS, Linux, mobile devices, VPN, DNS, Wi-Fi, Citrix, printers, conferencing, and hardware troubleshooting.</p></article>
+        </div>
       </section>
       <section class="section" id="skills" aria-labelledby="skills-title">
-        <div class="section-head"><span class="section-index">02</span><h2 id="skills-title">Skills &amp; tools</h2></div>
+        <div class="section-head"><span class="section-index">03</span><h2 id="skills-title">Skills &amp; tools</h2></div>
         <div class="skills">
           <article class="skill"><h3>Support &amp; service operations</h3><p>L1/L2 support, incident and request workflows, SLA management, escalation, root cause analysis, user onboarding</p></article>
           <article class="skill"><h3>Identity &amp; collaboration</h3><p>Microsoft 365, Teams, SharePoint, Active Directory, Entra ID, Google Workspace, MFA, RBAC, SSO, Group Policy</p></article>
@@ -87,8 +115,16 @@
           <article class="skill"><h3>ITSM &amp; delivery</h3><p>ServiceNow, Jira, BMC Remedy, ITIL practices, ticket tracking, vendor coordination, asset lifecycle</p></article>
         </div>
       </section>
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-head"><span class="section-index">04</span><h2 id="projects-title">Projects &amp; learning</h2></div>
+        <article class="project-card">
+          <div class="project-top"><div><span class="project-kicker">GitHub repository</span><h3>IT Learning &amp; Automation</h3></div><a class="project-link" href="https://github.com/shehzan359/IT-Learning-and-Automation" target="_blank" rel="noopener noreferrer" aria-label="Open IT Learning and Automation project on GitHub">View project <span aria-hidden="true">↗</span></a></div>
+          <p>A practical collection of scripts, automation projects, troubleshooting guides, and lab exercises covering IT support, Windows, macOS, Linux, PowerShell, Python, Active Directory, Intune, IAM, and infrastructure.</p>
+          <div class="chips"><span class="chip">PowerShell &amp; Python</span><span class="chip">Active Directory</span><span class="chip">Intune &amp; IAM</span><span class="chip">Networking</span><span class="chip">IT automation</span></div>
+        </article>
+      </section>
       <section class="section" id="experience" aria-labelledby="experience-title">
-        <div class="section-head"><span class="section-index">03</span><h2 id="experience-title">Work experience</h2></div>
+        <div class="section-head"><span class="section-index">05</span><h2 id="experience-title">Work experience</h2></div>
         <article class="job">
           <div class="job-top"><h3>IT Engineer · EOS IT Solutions (Stripe India)</h3><span class="date">Apr 2026 – Present</span></div>
           <p class="job-meta">Enterprise IT Support</p>
@@ -120,7 +156,7 @@
         </article>
       </section>
       <section class="section" id="education" aria-labelledby="education-title">
-        <div class="section-head"><span class="section-index">04</span><h2 id="education-title">Education &amp; certifications</h2></div>
+        <div class="section-head"><span class="section-index">06</span><h2 id="education-title">Education &amp; certifications</h2></div>
         <div class="edu"><div><h3>University of Mysore</h3><p>Master’s degree, Molecular Biology · Gold Medallist</p></div><span class="edu-date">2019 – 2021</span></div>
         <div class="edu"><div><h3>Government Arts and Science College, Bengaluru</h3><p>Bachelor of Science</p></div><span class="edu-date">2016 – 2019</span></div>
         <div class="chips" aria-label="Certifications and training">
