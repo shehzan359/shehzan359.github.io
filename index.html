@@ -59,6 +59,8 @@
     .contact a:last-child { color:var(--accent); }
     .focus-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
     .focus-grid .skill { min-height:145px; }
+    .focus-grid .skill h3 { display:flex; align-items:center; gap:9px; }
+    .topic-icon { display:inline-grid; place-items:center; flex:none; width:29px; height:29px; border-radius:9px; background:#e5eee5; font-size:1rem; line-height:1; }
     .project-card { padding:22px; border:1px solid var(--line); border-radius:15px; background:rgba(255,255,255,.72); box-shadow:0 10px 28px rgba(32,48,38,.035); }
     .project-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
     .project-kicker { display:block; margin-bottom:4px; color:var(--accent); font-size:.7rem; font-weight:750; letter-spacing:.1em; text-transform:uppercase; }
@@ -93,15 +95,15 @@
       <section class="section" id="focus" aria-labelledby="focus-title">
         <div class="section-head"><span class="section-index">02</span><h2 id="focus-title">What I work on</h2></div>
         <div class="skills focus-grid">
-          <article class="skill"><h3>AI &amp; productivity</h3><p>Practical use of AI tools for research, first drafts of support documentation, summarizing recurring issues, and reducing repetitive work, with human review.</p></article>
-          <article class="skill"><h3>Asset management</h3><p>Device inventory, assignment, deployment, lifecycle tracking, returns, and accurate IT asset records.</p></article>
-          <article class="skill"><h3>Vendor management</h3><p>Vendor communication and follow-up for support requests, service issues, equipment delivery, repairs, and replacements.</p></article>
-          <article class="skill"><h3>Procurement coordination</h3><p>IT hardware and software requests, quote and order follow-up, approvals, delivery tracking, and coordination with internal teams.</p></article>
-          <article class="skill"><h3>Employee IT support</h3><p>L1/L2 service, onboarding and offboarding, troubleshooting, incident response, clear updates, and SLA-focused resolution.</p></article>
-          <article class="skill"><h3>Identity &amp; endpoint operations</h3><p>Microsoft 365, Active Directory, Entra ID, MFA, access provisioning, Intune, Jamf, device compliance, and deployment.</p></article>
-          <article class="skill"><h3>IT service management</h3><p>ServiceNow, Jira, BMC Remedy, ticket queues, escalations, incident and request workflows, and service documentation.</p></article>
-          <article class="skill"><h3>Automation &amp; process improvement</h3><p>PowerShell, Power Automate, Jira and Slack workflows, recurring task automation, knowledge bases, and runbooks.</p></article>
-          <article class="skill"><h3>Workplace &amp; connectivity</h3><p>Windows, macOS, Linux, mobile devices, VPN, DNS, Wi-Fi, Citrix, printers, conferencing, and hardware troubleshooting.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🤖</span>AI &amp; productivity</h3><p>Practical use of AI tools for research, first drafts of support documentation, summarizing recurring issues, and reducing repetitive work, with human review.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">📦</span>Asset management</h3><p>Device inventory, assignment, deployment, lifecycle tracking, returns, and accurate IT asset records.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🤝</span>Vendor management</h3><p>Vendor communication and follow-up for support requests, service issues, equipment delivery, repairs, and replacements.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🛒</span>Procurement coordination</h3><p>IT hardware and software requests, quote and order follow-up, approvals, delivery tracking, and coordination with internal teams.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🛠️</span>Employee IT support</h3><p>L1/L2 service, onboarding and offboarding, troubleshooting, incident response, clear updates, and SLA-focused resolution.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🔐</span>Identity &amp; endpoint operations</h3><p>Microsoft 365, Active Directory, Entra ID, MFA, access provisioning, Intune, Jamf, device compliance, and deployment.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🎫</span>IT service management</h3><p>ServiceNow, Jira, BMC Remedy, ticket queues, escalations, incident and request workflows, and service documentation.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">⚙️</span>Automation &amp; process improvement</h3><p>PowerShell, Power Automate, Jira and Slack workflows, recurring task automation, knowledge bases, and runbooks.</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🌐</span>Workplace &amp; connectivity</h3><p>Windows, macOS, Linux, mobile devices, VPN, DNS, Wi-Fi, Citrix, printers, conferencing, and hardware troubleshooting.</p></article>
         </div>
       </section>
       <section class="section" id="skills" aria-labelledby="skills-title">
