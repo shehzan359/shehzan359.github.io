@@ -60,6 +60,8 @@
     .focus-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
     .focus-grid .skill { min-height:145px; }
     .focus-grid .skill h3 { display:flex; align-items:center; gap:9px; }
+    .skills:not(.focus-grid) .skill h3 { display:flex; align-items:center; gap:9px; }
+    .skills:not(.focus-grid) .topic-icon { width:27px; height:27px; }
     .topic-icon { display:inline-grid; place-items:center; flex:none; width:29px; height:29px; border-radius:9px; background:#e5eee5; font-size:1rem; line-height:1; }
     .project-card { padding:22px; border:1px solid var(--line); border-radius:15px; background:rgba(255,255,255,.72); box-shadow:0 10px 28px rgba(32,48,38,.035); }
     .project-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
@@ -109,12 +111,12 @@
       <section class="section" id="skills" aria-labelledby="skills-title">
         <div class="section-head"><span class="section-index">03</span><h2 id="skills-title">Skills &amp; tools</h2></div>
         <div class="skills">
-          <article class="skill"><h3>Support &amp; service operations</h3><p>L1/L2 support, incident and request workflows, SLA management, escalation, root cause analysis, user onboarding</p></article>
-          <article class="skill"><h3>Identity &amp; collaboration</h3><p>Microsoft 365, Teams, SharePoint, Active Directory, Entra ID, Google Workspace, MFA, RBAC, SSO, Group Policy</p></article>
-          <article class="skill"><h3>Devices &amp; endpoint management</h3><p>Intune, Jamf Pro, Tanium, FleetDM, MDM/MAM, device deployment, imaging, patching, compliance</p></article>
-          <article class="skill"><h3>Systems &amp; connectivity</h3><p>Windows, macOS, Linux, VPN, DNS, Wi-Fi, Citrix, printers, hardware and software troubleshooting</p></article>
-          <article class="skill"><h3>Automation &amp; documentation</h3><p>PowerShell, Power Automate, Slack workflows, Jira automation, knowledge bases, runbooks, process improvement</p></article>
-          <article class="skill"><h3>ITSM &amp; delivery</h3><p>ServiceNow, Jira, BMC Remedy, ITIL practices, ticket tracking, vendor coordination, asset lifecycle</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🎧</span>Support &amp; service operations</h3><p>L1/L2 support, incident and request workflows, SLA management, escalation, root cause analysis, user onboarding</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🔑</span>Identity &amp; collaboration</h3><p>Microsoft 365, Teams, SharePoint, Active Directory, Entra ID, Google Workspace, MFA, RBAC, SSO, Group Policy</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">📱</span>Devices &amp; endpoint management</h3><p>Intune, Jamf Pro, Tanium, FleetDM, MDM/MAM, device deployment, imaging, patching, compliance</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🌐</span>Systems &amp; connectivity</h3><p>Windows, macOS, Linux, VPN, DNS, Wi-Fi, Citrix, printers, hardware and software troubleshooting</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">📝</span>Automation &amp; documentation</h3><p>PowerShell, Power Automate, Slack workflows, Jira automation, knowledge bases, runbooks, process improvement</p></article>
+          <article class="skill"><h3><span class="topic-icon" aria-hidden="true">🎫</span>ITSM &amp; delivery</h3><p>ServiceNow, Jira, BMC Remedy, ITIL practices, ticket tracking, vendor coordination, asset lifecycle</p></article>
         </div>
       </section>
       <section class="section" id="projects" aria-labelledby="projects-title">
