@@ -85,6 +85,13 @@
     .project-card > p { max-width:760px; margin:12px 0 0; color:#4c5850; font-size:.91rem; }
     .project-link { flex:none; padding:7px 12px; border:1px solid #cbd9ce; border-radius:99px; color:var(--accent); font-size:.78rem; font-weight:700; text-decoration:none; }
     .project-link:hover { background:#eaf0ea; }
+    .recommendation-list { display:grid; gap:14px; }
+    .recommendation-card { margin:0; padding:20px 22px; border:1px solid var(--line); border-radius:14px; background:rgba(255,255,255,.68); }
+    .recommendation-card blockquote { margin:0; }
+    .recommendation-card blockquote p { color:#3f4842; font-size:.94rem; font-style:italic; line-height:1.75; }
+    .recommendation-card figcaption { margin-top:14px; color:var(--muted); font-size:.84rem; }
+    .recommendation-card figcaption strong { color:var(--ink); }
+    .recommendation-source { margin-top:14px !important; font-size:.82rem; }
     @media (max-width:850px) { .focus-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media (max-width:650px) { .focus-grid { grid-template-columns:1fr; } .focus-grid .skill { min-height:0; } .project-top { display:block; } .project-link { display:inline-flex; margin-top:12px; } }
   </style>
@@ -94,7 +101,7 @@
     <header class="topbar">
       <a class="brand" href="#top">SS<span aria-hidden="true">.</span></a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#focus">Focus areas</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a>
+        <a href="#about">About</a><a href="#focus">Focus areas</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#recommendations">Recommendations</a><a href="#education">Education</a>
       </nav>
     </header>
     <main id="top">
@@ -187,8 +194,26 @@
           </ul>
         </article>
       </section>
+      <section class="section" id="recommendations" aria-labelledby="recommendations-title">
+        <div class="section-head"><span class="section-index">06</span><h2 id="recommendations-title">Recommendations</h2></div>
+        <div class="recommendation-list">
+          <figure class="recommendation-card">
+            <blockquote><p>“had a great experience working with Shehzan. He  was collaborative, approachable, and always willing to support the team. I appreciated his professionalism, positive attitude, and willingness to share knowledge. It was a pleasure working together, and I wish them continued success in future endeavours.”</p></blockquote>
+            <figcaption><strong>Akanksha K V</strong> · Network Engineer Senior Associate, Synopsys Inc.</figcaption>
+          </figure>
+          <figure class="recommendation-card">
+            <blockquote><p>“I’ve had the opportunity to work alongside Shehzan and have always appreciated his technical expertise, problem-solving skills, and proactive approach to IT operations.<br><br>Shehzan takes ownership of complex technical issues, delivers effective solutions, and consistently demonstrates reliability and accountability. He actively shares his knowledge, collaborates well with the team, and contributes to improving operational efficiency.<br><br>His adaptability, technical competence, and willingness to support others make him a great colleague to work with.<br><br>I highly recommend Shehzan to any organization looking for a skilled, dependable, and dedicated IT Engineer.”</p></blockquote>
+            <figcaption><strong>Abhijin Gowda N</strong> · IT Engineer, Stripe Inc.</figcaption>
+          </figure>
+          <figure class="recommendation-card">
+            <blockquote><p>“Shehzan has a strong understanding of IT support and demonstrates good technical knowledge in troubleshooting and resolving technical issues.”</p></blockquote>
+            <figcaption><strong>Pratyush Pratap Singh</strong> · Senior Software Engineer, Synopsys</figcaption>
+          </figure>
+        </div>
+        <p class="recommendation-source">Source: <a href="https://www.linkedin.com/in/shehzan-shareef/details/recommendations/" target="_blank" rel="noopener noreferrer">LinkedIn recommendations</a></p>
+      </section>
       <section class="section" id="education" aria-labelledby="education-title">
-        <div class="section-head"><span class="section-index">06</span><h2 id="education-title">Education &amp; certifications</h2></div>
+        <div class="section-head"><span class="section-index">07</span><h2 id="education-title">Education &amp; certifications</h2></div>
         <div class="edu"><div><h3>University of Mysore</h3><p>Master’s degree, Molecular Biology · Gold Medallist</p></div><span class="edu-date">2019 – 2021</span></div>
         <div class="edu"><div><h3>Government Arts and Science College, Bengaluru</h3><p>Bachelor of Science</p></div><span class="edu-date">2016 – 2019</span></div>
         <div class="chips" aria-label="Certifications and training">
