@@ -55,6 +55,21 @@
     @media (max-width:650px) { .shell { width:min(100% - 30px, 920px); } .topbar { align-items:flex-start; gap:18px; } nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; font-size:.79rem; } main { padding-top:44px; } .skills { grid-template-columns:1fr; } .job-top,.edu { display:block; } .date,.edu-date { display:block; margin-top:3px; } footer { display:block; } }
     @media print { body { background:#fff; } .topbar { display:none; } main { padding-top:20px; } .shell { width:100%; } .section,.intro { break-inside:avoid; } }
 
+    .about-card { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(210px,.7fr); gap:22px; padding:22px; border:1px solid #dce5dc; border-radius:14px; background:#edf2ec; }
+    .about-kicker { display:inline-block; margin:0 0 8px; color:var(--accent); font-size:.68rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    .about-copy p { margin:0; color:#3f4842; font-size:.91rem; line-height:1.7; }
+    .about-copy p + p { margin-top:10px; }
+    .about-approach { display:flex; flex-wrap:wrap; gap:7px; margin-top:15px; }
+    .about-approach span { padding:5px 9px; border:1px solid #d7e1d7; border-radius:99px; color:#496255; background:rgba(255,255,255,.58); font-size:.68rem; font-weight:650; }
+    .about-highlights { padding:16px; border:1px solid #e0e7df; border-radius:11px; background:rgba(255,255,255,.78); }
+    .about-highlights-title { display:flex; align-items:center; gap:7px; margin-bottom:10px; color:#66756a; font-size:.68rem; font-weight:740; text-transform:uppercase; letter-spacing:.07em; }
+    .about-spark { color:var(--accent); font-size:.95rem; }
+    .about-stat { display:flex; align-items:center; gap:11px; padding:9px 0; border-top:1px solid #edf0eb; }
+    .about-stat strong { min-width:62px; color:var(--accent); font-size:1.8rem; line-height:1; letter-spacing:-.07em; }
+    .about-stat strong span { font-size:1.1rem; }
+    .about-stat > span { color:#58665d; font-size:.74rem; font-weight:620; }
+    .about-note { margin:6px 0 0 !important; color:var(--muted) !important; font-size:.68rem; }
+    @media (max-width:650px) { .about-card { grid-template-columns:1fr; gap:14px; padding:16px; } .about-highlights { display:grid; grid-template-columns:1fr 1fr; column-gap:10px; } .about-highlights-title,.about-note { grid-column:1/-1; } .about-stat { gap:7px; } .about-stat strong { min-width:auto; font-size:1.55rem; } .about-stat > span { font-size:.68rem; } }
     .contact { gap:9px 13px; }
     .contact a:last-child { color:var(--accent); }
     .focus-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
@@ -90,9 +105,22 @@
         <p class="intro-copy">Results-driven IT professional with 4+ years of experience supporting enterprise teams across end-user services, endpoint management, identity and access, and IT service operations. I enjoy solving the issue in front of me while improving the process that helps prevent it from happening again.</p>
         <div class="contact"><span>Based in India</span><a href="mailto:shehzans.shareef@gmail.com">Email me</a><a href="tel:+917353496684">+91 7353496684</a><a href="https://www.linkedin.com/in/shehzan-shareef" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/shehzan359" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       </section>
-      <section class="section" aria-labelledby="summary-title">
-        <div class="section-head"><span class="section-index">01</span><h2 id="summary-title">A little about my work</h2></div>
-        <p>My work sits at the intersection of people, devices, and the systems that keep a business moving. I support employees, manage endpoints and access, coordinate with vendors, and look for ways to make everyday IT services more reliable. I also explore practical uses of AI and automation to speed up research, documentation, and routine work.</p>
+      <section class="section about-section" aria-labelledby="summary-title">
+        <div class="section-head"><span class="section-index">01</span><h2 id="summary-title">About me</h2></div>
+        <div class="about-card">
+          <div class="about-copy">
+            <span class="about-kicker">People · systems · service</span>
+            <p>Helping people get back to work is what I enjoy most. I bring hands-on enterprise IT experience across user support, endpoint and identity management, ITSM, and workplace technology. I look beyond the immediate fix too: clear documentation, smoother handoffs, and thoughtful use of AI and automation can make support more consistent.</p>
+            <p>That same operational mindset carries into asset lifecycle, vendor coordination, and procurement—keeping the tools, equipment, and services moving for the teams that rely on them.</p>
+            <div class="about-approach"><span>Listen closely</span><span>Resolve clearly</span><span>Improve what repeats</span></div>
+          </div>
+          <aside class="about-highlights" aria-label="Career highlights">
+            <div class="about-highlights-title"><span class="about-spark" aria-hidden="true">✳</span> A few highlights</div>
+            <div class="about-stat"><strong>4<span>+</span></strong><span>years in enterprise IT</span></div>
+            <div class="about-stat"><strong>97<span>%</span></strong><span>SLA achievement</span></div>
+            <p class="about-note">Across a 40+ ticket weekly support queue.</p>
+          </aside>
+        </div>
       </section>
       <section class="section" id="focus" aria-labelledby="focus-title">
         <div class="section-head"><span class="section-index">02</span><h2 id="focus-title">What I work on</h2></div>
